@@ -1,16 +1,15 @@
-## Hi there 👋
+# Ormhel "OHM" Litong
+**IT Manager • Full-Stack Software Developer & Systems Architect**
 
-<!--
-**litongormhel/litongormhel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Builder of **[OHMployee](https://ohmployee.com)** — turning manual HR processes (from Google Sheets automation) into scalable Web + Android systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Project — [OHMployee](https://ohmployee.com)
+Full-stack HR & workforce operations platform covering **Plantilla**, **Vacancy**, **HR Emploc**, **Approvals**, **CENCOM**, and **OHMni AI Co-Pilot**.
+
+### Core Stack
+`TypeScript` · `Next.js` · `Flutter / Dart` · `Supabase (PostgreSQL, RLS, Edge Functions)` · `Vercel` · `Google Gemini AI`
+
+### Connect
+- Website: [ohmployee.com](https://ohmployee.com)
