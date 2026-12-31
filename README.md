@@ -10,9 +10,9 @@ Turning manual HR and operations workflows into scalable Web + Android systems.
 
 | Tool | Before | After | Impact |
 | :--- | :--- | :--- | :--- |
-| **PG Consolidator** *(Internal / Private)* | 3 weeks manual | < 1 minute | Automated dashboard summary |
-| **PPTX Conso** *(Internal / Private)* | 3 days manual | < 1 minute | Ready-to-present deck |
-| **MD3** *(Internal / Private)* | 5 days manual | < 1 minute | Automated output |
+| **Sales Fundamentals** *(Internal / Private)* | 3 weeks manual | < 1 minute | Automated dashboard summary |
+| **OOS & LSW Photos** *(Internal / Private)* | 3 days manual | < 1 minute | Ready-to-present deck |
+| **Monthly Coverage Plan** *(Internal / Private)* | 5 days manual | < 1 minute | Automated output |
 
 ### How I Work
 * **Spot the bottleneck:** Map repetitive manual work (Google Sheets, copy-pasting, slide decks).
