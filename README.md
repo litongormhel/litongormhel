@@ -1,5 +1,5 @@
 # Hi, I'm Ormhel "OHM" Litong 👋
-**IT Manager & Systems Builder • AI-assisted builder**  
+**IT Manager & Systems Builder • AI-assisted builder**
 Turning manual HR and operations workflows into scalable Web + Android systems.
 
 ### Featured Project
@@ -10,9 +10,9 @@ Turning manual HR and operations workflows into scalable Web + Android systems.
 
 | Tool | Before | After | Impact |
 | :--- | :--- | :--- | :--- |
-| **[PG Consolidator](https://github.com/litongormhel/PG)** | 3 weeks manual | < 1 minute | Automated dashboard summary |
-| **[PPTX Conso](https://github.com/litongormhel/PG/tree/main/pptx_consolidator)** | 3 days manual | < 1 minute | Ready-to-present deck |
-| **[MD3](https://github.com/litongormhel/PG/tree/main/md3)** | 5 days manual | < 1 minute | Automated output |
+| **PG Consolidator** *(Internal / Private)* | 3 weeks manual | < 1 minute | Automated dashboard summary |
+| **PPTX Conso** *(Internal / Private)* | 3 days manual | < 1 minute | Ready-to-present deck |
+| **MD3** *(Internal / Private)* | 5 days manual | < 1 minute | Automated output |
 
 ### How I Work
 * **Spot the bottleneck:** Map repetitive manual work (Google Sheets, copy-pasting, slide decks).
