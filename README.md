@@ -8,16 +8,18 @@ Builder of **[OHMployee](https://ohmployee.com)** — turning manual HR workflow
 ## Featured Project — [OHMployee](https://ohmployee.com)
 AI-assisted HR & workforce operations platform covering **Plantilla**, **Vacancy**, **HR Emploc**, **Approvals**, **CENCOM**, and **OHMni AI Co-Pilot**.
 
-## Other Projects & Automation Tools
-- **[PG Consolidator](https://github.com/litongormhel/PG)** *(Public — `litongormhel/PG`)*
-  - **Purpose:** Automates consolidation, compliance tracking, and executive dashboarding for 1,500+ Alfamart doors across P&G Sales Fundamentals metrics (SOS, SOSKU, SOD, SOP).
-  - **Before → After:** Manual copy-pasting and error-prone file merging → Automated, consistent consolidation and audit reports in seconds.
-- **[PPTX Conso](https://github.com/litongormhel/PG/tree/main/pptx_consolidator)** *(Public — `litongormhel/PG/pptx_consolidator`)*
-  - **Purpose:** Desktop utility that scans store photo folders and compiles consolidated P&G OOS & Critical Photo PowerPoint presentation decks from a template.
-  - **Before → After:** Repetitive manual slide updates and formatting → Automated deck generation ready for client and executive reporting.
-- **[MD3 Visit Generator](https://github.com/litongormhel/PG/tree/main/md3)** *(Public — `litongormhel/PG/md3`)*
-  - **Purpose:** Converts coordinator MCP workplan calendars into per-account Salesforce MD3 Visit Plan (LOAD) files (SM, Watsons, Super 8, Waltermart, Alfamart, SSD, RPI) plus an `MD3_Audit` workbook.
-  - **Before → After:** Manual calendar transcription prone to broken date cells and mismatched store codes → Strict store-matched, calendar-validated Salesforce LOAD files per account.
+## Automation & Operations Tools
+> *Together, these tools helped save ~2 encoder headcounts for the client by replacing repetitive manual consolidation with automated workflows.*
+
+- **[PG Consolidator](https://github.com/litongormhel/PG)**
+  - Automates Alfamart P&G Sales Fundamentals consolidation across 1,500+ doors (SOS, SOSKU, SOD, SOP).
+  - **Before → After:** **3 weeks** of manual spreadsheet consolidation → **under 1 minute**, complete with an automated **dashboard summary**.
+- **[PPTX Conso](https://github.com/litongormhel/PG/tree/main/pptx_consolidator)**
+  - Desktop GUI for P&G OOS & Critical Photo PPTX consolidation.
+  - **Before → After:** **3 days** of manual slide deck preparation → **under 1 minute** automated presentation generation.
+- **[MD3 Visit Generator](https://github.com/litongormhel/PG/tree/main/md3)**
+  - Converts coordinator MCP workplan calendars into per-account Salesforce MD3 Visit Plan LOAD files and an `MD3_Audit` workbook.
+  - **Before → After:** **5 days** of manual processing → **under 1 minute** automated output.
 
 ## Experience
 - **IT Manager & Systems Builder** — *Moses Cooperative* (`Current`)
