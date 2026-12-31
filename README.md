@@ -1,5 +1,5 @@
 # Ormhel "OHM" Litong
-**IT Manager • Full-Stack Software Developer & Systems Architect**
+**IT Manager & Systems Builder • AI-assisted builder**
 
 Builder of **[OHMployee](https://ohmployee.com)** — turning manual HR processes (from Google Sheets automation) into scalable Web + Android systems.
 
