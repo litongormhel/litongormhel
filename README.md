@@ -1,6 +1,6 @@
 # Hi, I'm Ormhel "OHM" Litong 👋
 **IT Manager & Systems Builder • AI-assisted builder**
-Turning manual HR and operations workflows into scalable Web + Android systems.
+Turning manual HR and operations workflows into scalable Web + Android & iOS systems.
 
 ### Featured Project
 * **OHMployee** ([ohmployee.com](https://ohmployee.com)) — HR & workforce operations platform (Web + Android) covering Plantilla, Vacancy, HR Emploc, Approvals, CENCOM, and OHMni AI Co-Pilot.
