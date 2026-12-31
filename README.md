@@ -26,9 +26,10 @@ Turning manual HR and operations workflows into scalable Web + Android & iOS sys
 * **IT Manager & Systems Builder** — *Moses Cooperative* (`Current`)
   * Leading IT operations and transforming manual HR/workforce workflows into scalable Web + Android & iOS systems.
 * **Market Intelligence Group Team Leader** — *Moses Cooperative* (`Jan 2014 – Earlier Tenure`)
-  * Managed operations, client reporting, and CEO updates for enterprise accounts (Procter & Gamble Philippines, Emperador Distiller Inc., Century Pacific Food Inc., Pacific Meat Corporation Inc., Rebisco Biscuit Corp.).
+  * Managed operations, client reporting, and CEO updates for enterprise accounts (Procter & Gamble Philippines, Emperador Distiller Inc., Century Pacific Food Inc.,).
 * **B.S. in Computer Engineering** — *Southern Luzon State University, Lucban, Quezon* (`2008 – 2013`)
 
 ### Connect
 * **Website:** [ohmployee.com](https://ohmployee.com)
+* **Email:** admin@ohmployee.com
 * *Core production systems are kept private to protect client and employee data. Happy to share architecture walkthroughs upon request.*
